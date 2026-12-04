@@ -7,12 +7,12 @@ Last updated: 2026-12-04 (after PR #235)
 ## State
 
 - `main` is live. The working branch `claude/push-main-origin-ji9wu2` is reset to `main` after every merge, so it should hold only unmerged work.
-- Nothing on the branch beyond this file's own update.
+- On the branch, not live: Chicago card cover swapped to George's 4:5 crop (1080x1350) on `/ig` and `/fb`.
 - Pending brief, not started: YouTube playlist embed on the Chicago article.
 
 ## Recently live (newest first)
 
-- **#235 (Dec 4):** Chicago reel card at the top of `/ig` and `/fb` (`chicago-reel`, links to the Chicago article top, no `#slides`; 9:16 cover `assets/chicago-reel/01-cover.png`, taller than the other cards). This handoff file and its `CLAUDE.md` pointer.
+- **#235 (Dec 4):** Chicago reel card at the top of `/ig` and `/fb` (`chicago-reel`, links to the Chicago article top, no `#slides`; cover `assets/chicago-reel/01-cover.png`). This handoff file and its `CLAUDE.md` pointer.
 - **#234 (Dec 2):** best-time page December title ("December Is the Quietest Month to Buy in St. Louis. There's One Catch."), December description, Quick Answer now "November through January… December is the quietest", December carousel cover. `/ig` and `/fb` have a December card on top (dated Dec 2, `best-time-december`); the November card keeps its own cover, `assets/best-time-pack/01-cover-november.jpg`.
 - **#233 (Nov 24):**
   - Retitles: neighborhoods index (91 pages, no "84"), Federal Pacific, home inspection.
