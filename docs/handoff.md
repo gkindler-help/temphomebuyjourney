@@ -8,6 +8,8 @@ Last updated: 2026-12-02 (after PR #234)
 
 - `main` is live. The working branch `claude/push-main-origin-ji9wu2` is reset to `main` after every merge, so it should hold only unmerged work.
 - On the branch, not live: this handoff file and its `CLAUDE.md` pointer.
+- On the branch, not live: Chicago reel card (Dec 4) at the top of `/ig` and `/fb` Latest posts, linking to `/articles/moving-from-chicago-to-st-louis` (no `#slides`; that page has no carousel). Cover at `assets/chicago-reel/01-cover.png` (1080x1920).
+- Pending brief, not started: YouTube playlist embed on the Chicago article.
 
 ## Recently live (newest first)
 
